@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mintuyadav8447-dot.github.io/prabhu-home-services/sitemap.xml
